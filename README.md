@@ -4,7 +4,7 @@ Portfólio pessoal desenvolvido com React, TypeScript e Vite.
 
 ## 🚀 Sobre
 
-Site de portfólio profissional apresentando minhas experiências, habilidades e projetos como Frontend Developer especializado em ReactJS, React Native e TypeScript.
+Site de portfólio profissional apresentando minhas experiências, habilidades e projetos como Software Engineer Fullstack (React, Next.js, Node.js, TypeScript).
 
 ## 💻 Tecnologias
 

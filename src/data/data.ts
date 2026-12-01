@@ -3,17 +3,17 @@ import type { Experience, Skill, Project } from '../types';
 export const experiences: Experience[] = [
   {
     company: 'Compass UOL',
-    role: 'Frontend Developer',
+    role: 'Software Engineer',
     period: 'Agosto 2023 - Presente',
-    description: 'Participei do desenvolvimento de três produtos B2B em produção: uma plataforma de recrutamento com IA generativa (LLMs) para ranqueamento automatizado de candidatos, um player de áudio customizado e um sistema de gestão de contratos de investimentos de alto valor. Lidero decisões técnicas de arquitetura no frontend e realizo code review da equipe.',
+    description: 'Desenvolvi soluções estratégicas, incluindo uma plataforma de recrutamento que usa LLMs para ranquear candidatos automaticamente e um player de áudio para monitoramento. Atuei no frontend de painéis administrativos, liderando decisões de arquitetura e o desenvolvimento de novas features. Como Fullstack, sustentei um produto de gestão de contratos de investimento de alto valor, corrigindo bugs críticos em produção.',
     highlight: true,
-    skills: ['React.js', 'TypeScript', 'Next.js', 'Node.js', 'REST API', 'Git']
+    skills: ['React.js', 'Next.js', 'Node.js', 'TypeScript', 'LLMs', 'REST API']
   },
   {
     company: 'Cointimes',
     role: 'Frontend Developer',
-    period: 'Maio 2022 - Agosto 2023',
-    description: 'Construí e mantive a interface web completa da maior plataforma de notícias sobre criptomoedas do Brasil usando React e Next.js, com foco em SEO e performance. Integrei o frontend ao backend via GraphQL e REST, liderei a equipe frontend com code review e mentoria técnica, e contribuí com o app mobile em Flutter e uma extensão de navegador em TypeScript.',
+    period: 'Dezembro 2022 - Agosto 2023',
+    description: 'Implementei a interface web completa da plataforma principal da empresa a partir dos layouts e do design system no Figma, com React e Next.js e foco em SEO. Integrei o frontend ao backend via GraphQL e APIs REST. Liderei, treinei e revisei o código da equipe de frontend, e participei das decisões técnicas do app mobile em Flutter e da extensão de navegador em TypeScript.',
     highlight: false,
     skills: ['React.js', 'Next.js', 'TypeScript', 'GraphQL', 'Flutter', 'SEO']
   },
@@ -21,9 +21,17 @@ export const experiences: Experience[] = [
     company: 'Conexpay',
     role: 'Frontend Developer',
     period: 'Novembro 2019 - Novembro 2022',
-    description: 'Responsável pelas aplicações web e mobile da empresa. Desenvolvi o app principal em React Native do zero, da coleta de requisitos à publicação nas lojas iOS e Android. Trabalhei no frontend web em ReactJS com deploy na AWS e contribuí para a arquitetura e estabilidade dos produtos.',
+    description: 'Responsável pelo desenvolvimento front-end das principais aplicações web e mobile da empresa. Criei do zero o aplicativo principal em React Native, conduzindo todo o processo: da coleta de requisitos à implementação em ReactJS e React Native, incluindo o deploy na AWS e a publicação nas lojas de aplicativos.',
     highlight: false,
     skills: ['React.js', 'React Native', 'JavaScript', 'AWS', 'SQL', 'Git']
+  },
+  {
+    company: 'Sonepar',
+    role: 'IT Helpdesk',
+    period: 'Setembro 2017 - Novembro 2019',
+    description: 'Monitorei e dei suporte a mais de 600 computadores, impressoras e à conexão de internet. Intermediava com fornecedores para resolver problemas técnicos e me deslocava para filiais em outras cidades quando havia demanda.',
+    highlight: false,
+    skills: ['Suporte técnico', 'Redes', 'Hardware']
   }
 ];
 
@@ -40,7 +48,9 @@ export const skills: Skill[] = [
   { name: 'Flutter', level: 70, icon: '🎯' },
   { name: 'SQL', level: 70, icon: '🗄️' },
   { name: 'Git', level: 90, icon: '🔀' },
-  { name: 'AWS', level: 75, icon: '☁️' }
+  { name: 'AWS', level: 75, icon: '☁️' },
+  { name: 'Docker', level: 70, icon: '🐳' },
+  { name: 'LLMs & GenAI', level: 75, icon: '🤖' }
 ];
 
 export const projects: Project[] = [

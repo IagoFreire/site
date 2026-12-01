@@ -33,7 +33,7 @@ const Hero = ({ isVisible, onNavigate }: HeroProps) => {
 
         <p className="hero-subtitle">
           <RotatingText
-            texts={['Frontend Developer', 'React Specialist', 'TypeScript Engineer']}
+            texts={['Software Engineer Fullstack', 'React · Next.js · Node.js', 'TypeScript & LLMs']}
             mainClassName="rotating-text-main"
             splitBy="words"
             initial={{ y: '100%', opacity: 0 }}
@@ -45,8 +45,8 @@ const Hero = ({ isVisible, onNavigate }: HeroProps) => {
         </p>
 
         <p className="hero-description">
-          Desenvolvedor apaixonado por criar experiências digitais incríveis e interfaces intuitivas.
-          Especializado em React, TypeScript e desenvolvimento mobile.
+          Desenvolvedor Fullstack com 7 anos de experiência em produtos digitais, com foco em
+          React, Next.js, Node.js e TypeScript — de apps mobile e integração de LLMs ao backend em tempo real.
         </p>
 
         <div className="hero-buttons">
@@ -69,7 +69,7 @@ const Hero = ({ isVisible, onNavigate }: HeroProps) => {
         <div className="hero-stats">
           <div className="stat">
             <div className="stat-number">
-              <CountUp from={0} to={6} suffix="+" duration={2} />
+              <CountUp from={0} to={7} suffix="+" duration={2} />
             </div>
             <div className="stat-label">Anos de Experiência</div>
           </div>
@@ -81,7 +81,7 @@ const Hero = ({ isVisible, onNavigate }: HeroProps) => {
           </div>
           <div className="stat">
             <div className="stat-number">
-              <CountUp from={0} to={3} duration={1.5} />
+              <CountUp from={0} to={4} duration={1.5} />
             </div>
             <div className="stat-label">Empresas</div>
           </div>

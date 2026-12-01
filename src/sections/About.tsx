@@ -8,16 +8,16 @@ const About = () => {
         <SectionHeader 
           icon={<Code2 />}
           title="Sobre Mim"
-          subtitle="Desenvolvedor Frontend em Limeira, São Paulo"
+          subtitle="Software Engineer Fullstack em Limeira, São Paulo"
         />
         
         <div className="about-content">
           <div className="about-card">
             <Rocket className="about-icon" />
-            <h3>Inovação</h3>
+            <h3>IA & Produto</h3>
             <p>
-              Crio soluções de software inovadoras e amigáveis aos usuários, sempre buscando 
-              as melhores práticas e tecnologias modernas.
+              Integro LLMs em produtos reais, como uma plataforma de recrutamento com ranqueamento
+              automático de candidatos, e lidero tecnicamente times de frontend.
             </p>
           </div>
           
@@ -25,8 +25,8 @@ const About = () => {
             <Terminal className="about-icon" />
             <h3>Experiência Técnica</h3>
             <p>
-              Proficiente em ReactJS, React Native, TypeScript e JavaScript. Familiarizado 
-              com Next.js, Flutter, Git e metodologias ágeis como Scrum.
+              React, Next.js, React Native e TypeScript no frontend; Node.js, GraphQL, APIs REST
+              e WebSocket no backend. Em projetos próprios, vou do app desktop (Electron) ao tempo real.
             </p>
           </div>
           
@@ -34,8 +34,8 @@ const About = () => {
             <Zap className="about-icon" />
             <h3>Cloud & DevOps</h3>
             <p>
-              Experiência com serviços AWS como EC2, CodeCommit e RDS para implantações 
-              em nuvem escaláveis e eficientes.
+              AWS (EC2, RDS), Docker, Cloudflare, proxies reversos e deploy — incluindo este site,
+              servido por um Cloudflare Tunnel.
             </p>
           </div>
         </div>
@@ -54,7 +54,7 @@ const About = () => {
           <div className="education-body">
             <span className="education-degree">Tecnólogo em Análise e Desenvolvimento de Sistemas</span>
             <span className="education-institution">Faculdades Integradas Einstein de Limeira</span>
-            <span className="education-year">Concluído em 2020</span>
+            <span className="education-year">2018 – 2021</span>
           </div>
         </div>
       </div>

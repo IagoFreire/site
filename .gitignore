@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Cloudflare Tunnel: tem o ID do tunnel e caminhos da sua maquina (gerado pelo iniciar.bat)
+cloudflared.yml

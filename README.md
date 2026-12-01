@@ -60,6 +60,28 @@ npm run build
 npm run preview
 ```
 
+## 🌐 Rodando no próprio computador (Cloudflare Tunnel)
+
+O `iniciar.bat` sobe o site neste computador, sem servidor na nuvem:
+
+1. Instala o Node.js e o `cloudflared` com o `winget`, se faltarem.
+2. Confere o `.env.local` (copie de `.env.local.example`) e roda `npm install` e `npm run build`.
+3. Roda `scripts/setup-tunnel.cjs`: pede o login na Cloudflare pelo navegador na primeira vez,
+   **cria o tunnel** `iagofreire-site` se não existir ou **baixa as credenciais** se ele já existir,
+   aponta o DNS e gera o `cloudflared.yml` (fica fora do git).
+4. Abre duas janelas: `scripts/serve.mjs` (servidor do `dist/` na porta 4173, com as regras de
+   cache do `public/_headers`) e o tunnel. Para desligar, feche as duas.
+
+Se `iagofreire.dev` ainda tiver um registro DNS antigo (o do servidor), o tunnel não mexe nele.
+Para trocar, rode uma vez:
+
+```powershell
+$env:SITE_OVERWRITE_DNS = "1"; node scripts/setup-tunnel.cjs
+```
+
+Outras variáveis: `SITE_HOSTNAME`, `SITE_TUNNEL`, `SITE_PORT`.
+Rode o site em **um computador por vez** com o mesmo tunnel.
+
 ## 📝 Licença
 
 © 2026 Iago Freire. Todos os direitos reservados.

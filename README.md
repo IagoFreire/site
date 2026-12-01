@@ -65,7 +65,8 @@ npm run preview
 O `iniciar.bat` sobe o site neste computador, sem servidor na nuvem:
 
 1. Instala o Node.js e o `cloudflared` com o `winget`, se faltarem.
-2. Confere o `.env.local` (copie de `.env.local.example`) e roda `npm install` e `npm run build`.
+2. Atualiza o código com `git pull` (se a pasta veio do `git clone`), confere o `.env.local`
+   (copie de `.env.local.example`) e roda `npm install` e `npm run build`.
 3. Roda `scripts/setup-tunnel.cjs`: pede o login na Cloudflare pelo navegador na primeira vez,
    **cria o tunnel** `iagofreire-site` se não existir ou **baixa as credenciais** se ele já existir,
    aponta o DNS e gera o `cloudflared.yml` (fica fora do git).
